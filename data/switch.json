@@ -1,0 +1,10 @@
+[
+  {"from":"Photoshop","to":"gimp","keep":"GIMP opens PSD files and works with layers and masks.","change":"Some Photoshop effects don’t carry over, and the menus are arranged differently."},
+  {"from":"Microsoft Office","to":"libreoffice","keep":"LibreOffice opens and saves Word, Excel and PowerPoint files.","change":"Complex layouts can shift, so check important files before you send them."},
+  {"from":"Lightroom","to":"darktable","keep":"darktable edits raw photos and leaves the originals untouched.","change":"Expect to redo most of your Lightroom edits."},
+  {"from":"Illustrator","to":"inkscape","keep":"Inkscape draws the same kind of scalable artwork and saves it as SVG.","change":"It opens AI files only if they were saved with PDF content."},
+  {"from":"Premiere Pro","to":"kdenlive","keep":"Kdenlive edits video and sound on several tracks.","change":"It can’t open Premiere project files, so finish current projects first."},
+  {"from":"1Password","to":"keepassxc","keep":"KeePassXC stores your logins in one encrypted file.","change":"There is no account behind it. You back up and sync the file yourself."},
+  {"from":"Evernote","to":"joplin","keep":"Joplin imports the ENEX files that Evernote exports.","change":"Notes are written in Markdown, and you choose where they sync."},
+  {"from":"Unity","to":"godot","keep":"Godot makes 2D and 3D games and includes its own editor.","change":"Unity projects don’t open in it. You would rebuild your game."}
+]

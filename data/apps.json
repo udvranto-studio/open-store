@@ -1,0 +1,729 @@
+{
+  "checked": "2026-12-30",
+  "apps": [
+    {
+      "id": "gimp",
+      "name": "GIMP",
+      "task": "pictures",
+      "summary": "Edit photos and make images",
+      "goodFor": "Retouching photos and working in layers",
+      "maker": "The GIMP team",
+      "license": "GPL-3.0+ AND LGPL-3.0+",
+      "licenseLabel": "GPL 3",
+      "version": "3.2.8",
+      "released": "2026-11-02",
+      "download": "https://www.gimp.org/downloads/",
+      "source": "https://gitlab.gnome.org/GNOME/gimp/",
+      "winget": "GIMP.GIMP.3",
+      "brew": "gimp",
+      "flathub": "org.gimp.GIMP",
+      "shots": [
+        {
+          "file": "gimp.webp",
+          "width": 1248,
+          "height": 702
+        },
+        {
+          "file": "gimp-2.webp",
+          "width": 1248,
+          "height": 681
+        }
+      ]
+    },
+    {
+      "id": "krita",
+      "name": "Krita",
+      "task": "pictures",
+      "summary": "Draw and paint",
+      "goodFor": "Digital painting, comics and animation",
+      "maker": "Krita Foundation",
+      "license": "GPL-3.0-only",
+      "licenseLabel": "GPL 3",
+      "version": "5.3.5",
+      "released": "2026-11-25",
+      "download": "https://krita.org/en/download/",
+      "source": "https://invent.kde.org/graphics/krita",
+      "winget": "KDE.Krita",
+      "brew": "krita",
+      "flathub": "org.kde.krita",
+      "shots": [
+        {
+          "file": "krita.webp",
+          "width": 1248,
+          "height": 677
+        },
+        {
+          "file": "krita-2.webp",
+          "width": 1248,
+          "height": 702
+        }
+      ]
+    },
+    {
+      "id": "inkscape",
+      "name": "Inkscape",
+      "task": "pictures",
+      "summary": "Draw logos, icons and diagrams",
+      "goodFor": "Artwork that stays sharp at any size",
+      "maker": "The Inkscape Community",
+      "license": "GPL-2.0-or-later",
+      "licenseLabel": "GPL 2",
+      "version": "1.4.4",
+      "released": "2026-05-06",
+      "download": "https://inkscape.org/release/",
+      "source": "https://gitlab.com/inkscape/inkscape",
+      "winget": "Inkscape.Inkscape",
+      "brew": "inkscape",
+      "flathub": "org.inkscape.Inkscape",
+      "shots": [
+        {
+          "file": "inkscape.webp",
+          "width": 1218,
+          "height": 735
+        },
+        {
+          "file": "inkscape-2.webp",
+          "width": 1218,
+          "height": 736
+        }
+      ]
+    },
+    {
+      "id": "darktable",
+      "name": "darktable",
+      "task": "pictures",
+      "summary": "Develop raw photos",
+      "goodFor": "Sorting and correcting photos from a camera",
+      "maker": "darktable developers",
+      "license": "GPL-3.0+",
+      "licenseLabel": "GPL 3",
+      "version": "5.8.0",
+      "released": "2026-12-21",
+      "download": "https://www.darktable.org/install/",
+      "source": "https://github.com/darktable-org/darktable",
+      "winget": "darktable.darktable",
+      "brew": null,
+      "flathub": "org.darktable.Darktable",
+      "shots": [
+        {
+          "file": "darktable.webp",
+          "width": 1248,
+          "height": 728
+        },
+        {
+          "file": "darktable-2.webp",
+          "width": 1248,
+          "height": 728
+        }
+      ]
+    },
+    {
+      "id": "kdenlive",
+      "name": "Kdenlive",
+      "task": "video",
+      "summary": "Edit video",
+      "goodFor": "Cutting footage on several tracks",
+      "maker": "KDE",
+      "license": "GPL-3.0-only",
+      "licenseLabel": "GPL 3",
+      "version": "26.12.0",
+      "released": "2026-12-10",
+      "download": "https://kdenlive.org/download/",
+      "source": "https://invent.kde.org/multimedia/kdenlive",
+      "winget": "KDE.Kdenlive",
+      "brew": "kdenlive",
+      "flathub": "org.kde.kdenlive",
+      "shots": [
+        {
+          "file": "kdenlive.webp",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "file": "kdenlive-2.webp",
+          "width": 1186,
+          "height": 655
+        }
+      ]
+    },
+    {
+      "id": "obs-studio",
+      "name": "OBS Studio",
+      "task": "video",
+      "summary": "Record your screen or stream live",
+      "goodFor": "Tutorials, game streams and talks",
+      "maker": "OBS Project",
+      "license": "GPL-2.0-or-later",
+      "licenseLabel": "GPL 2",
+      "version": "33.1.0",
+      "released": "2026-12-29",
+      "download": "https://obsproject.com/download",
+      "source": "https://github.com/obsproject/obs-studio",
+      "winget": "OBSProject.OBSStudio",
+      "brew": "obs",
+      "flathub": "com.obsproject.Studio",
+      "shots": [
+        {
+          "file": "obs-studio.webp",
+          "width": 972,
+          "height": 671
+        }
+      ]
+    },
+    {
+      "id": "handbrake",
+      "name": "HandBrake",
+      "task": "video",
+      "summary": "Convert video files",
+      "goodFor": "Making a video smaller or changing its format",
+      "maker": "HandBrake Team",
+      "license": "GPL-2.0-only",
+      "licenseLabel": "GPL 2",
+      "version": "1.12.0",
+      "released": "2026-12-20",
+      "download": "https://handbrake.fr/downloads.php",
+      "source": "https://github.com/HandBrake/HandBrake",
+      "winget": "HandBrake.HandBrake",
+      "brew": "handbrake-app",
+      "flathub": "fr.handbrake.ghb",
+      "shots": [
+        {
+          "file": "handbrake.webp",
+          "width": 624,
+          "height": 351
+        },
+        {
+          "file": "handbrake-2.webp",
+          "width": 624,
+          "height": 351
+        }
+      ]
+    },
+    {
+      "id": "audacity",
+      "name": "Audacity",
+      "task": "video",
+      "summary": "Record and edit sound",
+      "goodFor": "Podcasts, voice recordings and music clips",
+      "maker": "Muse Group",
+      "license": "GPL-3.0-only",
+      "licenseLabel": "GPL 3",
+      "version": "4.0.2",
+      "released": "2026-10-29",
+      "download": "https://www.audacityteam.org/download/",
+      "source": "https://github.com/audacity/audacity",
+      "winget": "Audacity.Audacity",
+      "brew": "audacity",
+      "flathub": "org.audacityteam.Audacity",
+      "shots": [
+        {
+          "file": "audacity.webp",
+          "width": 1200,
+          "height": 887
+        }
+      ]
+    },
+    {
+      "id": "vlc",
+      "name": "VLC",
+      "task": "video",
+      "summary": "Play video and music",
+      "goodFor": "Playing almost any media file",
+      "maker": "VideoLAN",
+      "license": "GPL-2.0+",
+      "licenseLabel": "GPL 2",
+      "version": "3.0.24",
+      "released": "2026-09-17",
+      "download": "https://www.videolan.org/vlc/",
+      "source": "https://code.videolan.org/videolan/vlc",
+      "winget": "VideoLAN.VLC",
+      "brew": "vlc",
+      "flathub": "org.videolan.VLC",
+      "shots": [
+        {
+          "file": "vlc.webp",
+          "width": 1000,
+          "height": 686
+        }
+      ]
+    },
+    {
+      "id": "libreoffice",
+      "name": "LibreOffice",
+      "task": "writing",
+      "summary": "Write documents, spreadsheets and slides",
+      "goodFor": "Everyday office files, including Word and Excel formats",
+      "maker": "The Document Foundation",
+      "license": "MPL-2.0",
+      "licenseLabel": "MPL 2.0",
+      "version": "26.8.4.1",
+      "released": "2026-12-18",
+      "download": "https://www.libreoffice.org/download/download-libreoffice/",
+      "source": "https://github.com/LibreOffice/core",
+      "winget": "TheDocumentFoundation.LibreOffice",
+      "brew": "libreoffice",
+      "flathub": "org.libreoffice.LibreOffice",
+      "shots": [
+        {
+          "file": "libreoffice.webp",
+          "width": 1280,
+          "height": 893
+        },
+        {
+          "file": "libreoffice-2.webp",
+          "width": 1280,
+          "height": 737
+        }
+      ]
+    },
+    {
+      "id": "joplin",
+      "name": "Joplin",
+      "task": "writing",
+      "summary": "Take notes and keep to-do lists",
+      "goodFor": "Notes in Markdown, on a computer or phone",
+      "maker": "Laurent Cozic and contributors",
+      "license": "AGPL-3.0-or-later",
+      "licenseLabel": "AGPL 3",
+      "version": "3.7.27",
+      "released": "2026-12-20",
+      "download": "https://joplinapp.org/help/install/",
+      "source": "https://github.com/laurent22/joplin",
+      "winget": "Joplin.Joplin",
+      "brew": "joplin",
+      "flathub": "net.cozic.joplin_desktop",
+      "shots": [
+        {
+          "file": "joplin.webp",
+          "width": 1173,
+          "height": 703
+        },
+        {
+          "file": "joplin-2.webp",
+          "width": 1280,
+          "height": 1031
+        }
+      ]
+    },
+    {
+      "id": "zotero",
+      "name": "Zotero",
+      "task": "writing",
+      "summary": "Collect and cite sources",
+      "goodFor": "Essays, theses and research papers",
+      "maker": "Corporation for Digital Scholarship",
+      "license": "AGPL-3.0",
+      "licenseLabel": "AGPL 3",
+      "version": "11.0",
+      "released": "2026-12-21",
+      "download": "https://www.zotero.org/download/",
+      "source": "https://github.com/zotero/zotero",
+      "winget": "DigitalScholar.Zotero",
+      "brew": "zotero",
+      "flathub": "org.zotero.Zotero",
+      "shots": [
+        {
+          "file": "zotero.webp",
+          "width": 1188,
+          "height": 735
+        },
+        {
+          "file": "zotero-2.webp",
+          "width": 1188,
+          "height": 735
+        }
+      ]
+    },
+    {
+      "id": "anki",
+      "name": "Anki",
+      "task": "writing",
+      "summary": "Learn with flash cards",
+      "goodFor": "Languages, exams and anything you need to remember",
+      "maker": "Damien Elmes",
+      "license": "AGPL-3.0+",
+      "licenseLabel": "AGPL 3",
+      "version": "26.11",
+      "released": "2026-12-09",
+      "download": "https://apps.ankiweb.net/",
+      "source": "https://github.com/ankitects/anki",
+      "winget": "Anki.Anki",
+      "brew": "anki",
+      "flathub": "net.ankiweb.Anki",
+      "shots": [
+        {
+          "file": "anki.webp",
+          "width": 467,
+          "height": 423
+        }
+      ]
+    },
+    {
+      "id": "calibre",
+      "name": "calibre",
+      "task": "writing",
+      "summary": "Organise and convert e-books",
+      "goodFor": "A large e-book library",
+      "maker": "Kovid Goyal",
+      "license": "GPL-3.0",
+      "licenseLabel": "GPL 3",
+      "version": "9.20.0",
+      "released": "2026-12-04",
+      "download": "https://calibre-ebook.com/download",
+      "source": "https://github.com/kovidgoyal/calibre",
+      "winget": "calibre.calibre",
+      "brew": "calibre",
+      "flathub": "com.calibre_ebook.calibre",
+      "shots": [
+        {
+          "file": "calibre.webp",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "file": "calibre-2.webp",
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "id": "firefox",
+      "name": "Firefox",
+      "task": "internet",
+      "summary": "Browse the web",
+      "goodFor": "Everyday browsing with tracking protection",
+      "maker": "Mozilla",
+      "license": "MPL-2.0",
+      "licenseLabel": "MPL 2.0",
+      "version": "162.0.2",
+      "released": "2026-12-18",
+      "download": "https://www.firefox.com/",
+      "source": "https://github.com/mozilla-firefox/firefox",
+      "winget": "Mozilla.Firefox",
+      "brew": "firefox",
+      "flathub": "org.mozilla.firefox",
+      "shots": [
+        {
+          "file": "firefox.webp",
+          "width": 1177,
+          "height": 804
+        },
+        {
+          "file": "firefox-2.webp",
+          "width": 1177,
+          "height": 804
+        }
+      ]
+    },
+    {
+      "id": "thunderbird",
+      "name": "Thunderbird",
+      "task": "internet",
+      "summary": "Read email and plan your calendar",
+      "goodFor": "Several email accounts in one place",
+      "maker": "MZLA Technologies (Mozilla)",
+      "license": "MPL-2.0",
+      "licenseLabel": "MPL 2.0",
+      "version": "140.10.2 ESR",
+      "released": "2026-05-07",
+      "download": "https://www.thunderbird.net/",
+      "source": "https://github.com/thunderbird/thunderbird-desktop",
+      "winget": "Mozilla.Thunderbird",
+      "brew": "thunderbird",
+      "flathub": "org.mozilla.Thunderbird",
+      "shots": [
+        {
+          "file": "thunderbird.webp",
+          "width": 1280,
+          "height": 802
+        },
+        {
+          "file": "thunderbird-2.webp",
+          "width": 1280,
+          "height": 802
+        }
+      ]
+    },
+    {
+      "id": "signal",
+      "name": "Signal",
+      "task": "internet",
+      "summary": "Send private messages and call",
+      "goodFor": "End-to-end encrypted chats and calls",
+      "maker": "Signal Foundation",
+      "license": "AGPL-3.0-only",
+      "licenseLabel": "AGPL 3",
+      "version": "8.39.3",
+      "released": "2026-12-18",
+      "download": "https://signal.org/download/",
+      "source": "https://github.com/signalapp/Signal-Desktop",
+      "winget": "OpenWhisperSystems.Signal",
+      "brew": "signal",
+      "flathub": "org.signal.Signal",
+      "shots": [
+        {
+          "file": "signal.webp",
+          "width": 800,
+          "height": 488
+        }
+      ]
+    },
+    {
+      "id": "keepassxc",
+      "name": "KeePassXC",
+      "task": "internet",
+      "summary": "Store passwords",
+      "goodFor": "Keeping passwords in an encrypted file you control",
+      "maker": "KeePassXC Team",
+      "license": "GPL-3.0-or-later",
+      "licenseLabel": "GPL 3",
+      "version": "2.8.0",
+      "released": "2026-10-21",
+      "download": "https://keepassxc.org/download/",
+      "source": "https://github.com/keepassxreboot/keepassxc",
+      "winget": "KeePassXCTeam.KeePassXC",
+      "brew": "keepassxc",
+      "flathub": "org.keepassxc.KeePassXC",
+      "shots": [
+        {
+          "file": "keepassxc.webp",
+          "width": 1280,
+          "height": 973
+        },
+        {
+          "file": "keepassxc-2.webp",
+          "width": 1248,
+          "height": 890
+        }
+      ]
+    },
+    {
+      "id": "localsend",
+      "name": "LocalSend",
+      "task": "internet",
+      "summary": "Send files to devices nearby",
+      "goodFor": "Moving files between a phone and a computer",
+      "maker": "Tien Do Nam",
+      "license": "Apache-2.0",
+      "licenseLabel": "Apache 2.0",
+      "version": "1.19.1",
+      "released": "2026-12-12",
+      "download": "https://localsend.org/download",
+      "source": "https://github.com/localsend/localsend",
+      "winget": "LocalSend.LocalSend",
+      "brew": "localsend",
+      "flathub": "org.localsend.localsend_app",
+      "shots": [
+        {
+          "file": "localsend.webp",
+          "width": 1161,
+          "height": 821
+        },
+        {
+          "file": "localsend-2.webp",
+          "width": 1161,
+          "height": 821
+        }
+      ]
+    },
+    {
+      "id": "qbittorrent",
+      "name": "qBittorrent",
+      "task": "internet",
+      "summary": "Download torrents",
+      "goodFor": "Large downloads, such as Linux images",
+      "maker": "The qBittorrent Project",
+      "license": "GPL-3.0-or-later and OpenSSL",
+      "licenseLabel": "GPL 3",
+      "version": "5.3.2",
+      "released": "2026-12-24",
+      "download": "https://www.qbittorrent.org/download",
+      "source": "https://github.com/qbittorrent/qBittorrent",
+      "winget": "qBittorrent.qBittorrent",
+      "brew": null,
+      "flathub": "org.qbittorrent.qBittorrent",
+      "shots": [
+        {
+          "file": "qbittorrent.webp",
+          "width": 1228,
+          "height": 809
+        }
+      ]
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "task": "build",
+      "summary": "Model, animate and render in 3D",
+      "goodFor": "Animation, visual effects and 3D models",
+      "maker": "Blender Foundation",
+      "license": "GPL-3.0",
+      "licenseLabel": "GPL 3",
+      "version": "5.3",
+      "released": "2026-11-10",
+      "download": "https://www.blender.org/download/",
+      "source": "https://projects.blender.org/blender/blender",
+      "winget": "BlenderFoundation.Blender",
+      "brew": "blender",
+      "flathub": "org.blender.Blender",
+      "shots": [
+        {
+          "file": "blender.webp",
+          "width": 1248,
+          "height": 702
+        },
+        {
+          "file": "blender-2.webp",
+          "width": 1248,
+          "height": 702
+        }
+      ]
+    },
+    {
+      "id": "freecad",
+      "name": "FreeCAD",
+      "task": "build",
+      "summary": "Design parts in 3D",
+      "goodFor": "Mechanical parts, buildings and 3D prints",
+      "maker": "The FreeCAD Team",
+      "license": "LGPL-2.1",
+      "licenseLabel": "LGPL 2.1",
+      "version": "26.3.0",
+      "released": "2026-12-03",
+      "download": "https://www.freecad.org/downloads.php",
+      "source": "https://github.com/FreeCAD/FreeCAD",
+      "winget": "FreeCAD.FreeCAD",
+      "brew": "freecad",
+      "flathub": "org.freecad.FreeCAD",
+      "shots": [
+        {
+          "file": "freecad.webp",
+          "width": 1248,
+          "height": 768
+        },
+        {
+          "file": "freecad-2.webp",
+          "width": 1248,
+          "height": 768
+        }
+      ]
+    },
+    {
+      "id": "kicad",
+      "name": "KiCad",
+      "task": "build",
+      "summary": "Design circuit boards",
+      "goodFor": "Schematics and board layouts",
+      "maker": "The KiCad Developers",
+      "license": "GPL-3.0-or-later",
+      "licenseLabel": "GPL 3",
+      "version": "10.0.9",
+      "released": "2026-12-15",
+      "download": "https://www.kicad.org/download/",
+      "source": "https://gitlab.com/kicad/code/kicad",
+      "winget": "KiCad.KiCad",
+      "brew": "kicad",
+      "flathub": "org.kicad.KiCad",
+      "shots": [
+        {
+          "file": "kicad.webp",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "file": "kicad-2.webp",
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "id": "qgis",
+      "name": "QGIS",
+      "task": "build",
+      "summary": "Make and study maps",
+      "goodFor": "Working with geographic data",
+      "maker": "QGIS Development Team",
+      "license": "GPL-2.0+",
+      "licenseLabel": "GPL 2",
+      "version": "4.4.0",
+      "released": "2026-11-20",
+      "download": "https://qgis.org/download/",
+      "source": "https://github.com/qgis/QGIS/",
+      "winget": "OSGeo.QGIS",
+      "brew": "qgis",
+      "flathub": "org.qgis.qgis",
+      "shots": [
+        {
+          "file": "qgis.webp",
+          "width": 1248,
+          "height": 708
+        },
+        {
+          "file": "qgis-2.webp",
+          "width": 1280,
+          "height": 618
+        }
+      ]
+    },
+    {
+      "id": "godot",
+      "name": "Godot",
+      "task": "build",
+      "summary": "Make 2D and 3D games",
+      "goodFor": "Games for computers, phones and the web",
+      "maker": "The Godot Engine Community",
+      "license": "MIT",
+      "licenseLabel": "MIT",
+      "version": "4.8",
+      "released": "2026-12-10",
+      "download": "https://godotengine.org/download/",
+      "source": "https://github.com/godotengine/godot",
+      "winget": "GodotEngine.GodotEngine",
+      "brew": "godot",
+      "flathub": "org.godotengine.Godot",
+      "shots": [
+        {
+          "file": "godot.webp",
+          "width": 1269,
+          "height": 730
+        },
+        {
+          "file": "godot-2.webp",
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "id": "vscodium",
+      "name": "VSCodium",
+      "task": "build",
+      "summary": "Write code",
+      "goodFor": "Coding in VS Code without Microsoft’s telemetry",
+      "maker": "The VSCodium team",
+      "license": "MIT",
+      "licenseLabel": "MIT",
+      "version": "1.143.17232",
+      "released": "2026-10-28",
+      "download": "https://vscodium.com/",
+      "source": "https://github.com/VSCodium/vscodium",
+      "winget": "VSCodium.VSCodium",
+      "brew": "vscodium",
+      "flathub": "com.vscodium.codium",
+      "shots": [
+        {
+          "file": "vscodium.webp",
+          "width": 1280,
+          "height": 819
+        },
+        {
+          "file": "vscodium-2.webp",
+          "width": 1280,
+          "height": 852
+        }
+      ]
+    }
+  ]
+}
