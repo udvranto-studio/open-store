@@ -48,7 +48,7 @@ export function Compare() {
                 <span className="sr-only">{app.name}</span>
                 <AppSelect label={i ? 'Second app' : 'First app'} value={ids[i]} onChange={(id) => setIds(ids.map((old, n) => (n === i ? id : old)))} />
                 <div className="mt-4 aspect-16/10 overflow-hidden rounded-xl border bg-muted">
-                  <AppShot app={app} className="size-full object-cover object-top" />
+                  <AppShot key={app.id} app={app} className="motion-swap size-full object-cover object-top" />
                 </div>
               </th>
             ))}
@@ -61,7 +61,7 @@ export function Compare() {
               {pair.map((app, i) => (
                 <td className={`${cell} border-t`} key={i}>
                   <span aria-hidden="true" className="block text-sm font-semibold md:hidden">{label}</span>
-                  {value(app)}
+                  <span key={app.id} className="motion-swap block">{value(app)}</span>
                 </td>
               ))}
             </tr>

@@ -16,7 +16,7 @@ export function InstallTabs({ app }: { app: StoreApp }) {
       {SYSTEMS.map(([key, s]) => {
         const id = s.id(app);
         return (
-          <TabsContent value={key} key={key} forceMount className="nojs-show grid min-w-0 gap-3 text-base data-[state=inactive]:hidden">
+          <TabsContent value={key} key={key} forceMount className="nojs-show motion-swap grid min-w-0 gap-3 text-base data-[state=inactive]:hidden">
             {id ? (
               <>
                 <p className="text-muted-foreground">{s.how}</p>

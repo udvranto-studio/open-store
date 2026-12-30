@@ -12,6 +12,8 @@ const SAMPLE = ['firefox', 'libreoffice', 'vlc'];
 type Store = {
   list: string[];
   isSample: boolean;
+  /** How many times the list has changed on this page. Lets the count react to a change. */
+  changes: number;
   toggle: (id: string) => void;
   listOpen: boolean;
   setListOpen: (open: boolean) => void;
@@ -52,6 +54,7 @@ function readList() {
 
 export function StoreProvider({ children }: { children: ReactNode }) {
   const [saved, setSaved] = useState<string[] | null>(null);
+  const [changes, setChanges] = useState(0);
   const [listOpen, setListOpen] = useState(false);
   const [system, setSystemState] = useState<System>('windows');
   const [filter, setFilterState] = useState<Filter>(NO_FILTER);
@@ -90,9 +93,11 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     return {
       list,
       isSample: saved === null,
+      changes,
       toggle(id) {
         const next = list.includes(id) ? list.filter((x) => x !== id) : [...list, id];
         setSaved(next);
+        setChanges((n) => n + 1);
         write('localStorage', LIST_KEY, next);
       },
       listOpen,
@@ -102,7 +107,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       filter,
       setFilter,
     };
-  }, [saved, listOpen, system, setSystem, filter, setFilter]);
+  }, [saved, changes, listOpen, system, setSystem, filter, setFilter]);
 
   return <StoreContext value={store}>{children}</StoreContext>;
 }

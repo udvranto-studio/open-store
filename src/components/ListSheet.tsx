@@ -13,7 +13,7 @@ import { ListCommand } from './ListCommand';
 import { useStore } from './StoreProvider';
 
 export function ListSheet() {
-  const { list, isSample, toggle, listOpen, setListOpen } = useStore();
+  const { list, changes, isSample, toggle, listOpen, setListOpen } = useStore();
   const body = useRef<HTMLDivElement>(null);
   const [status, setStatus] = useState('');
   const returnFocus = useReturnFocus();
@@ -34,7 +34,7 @@ export function ListSheet() {
         <Button type="button" className="needs-js" data-list-button>
           <ListChecksIcon aria-hidden="true" />
           <span className="max-sm:sr-only">Your list</span>
-          <span data-count>{list.length}</span>
+          <span key={changes} data-count className={changes ? 'motion-pop inline-block' : 'inline-block'}>{list.length}</span>
           <span className="sr-only">{list.length === 1 ? 'app' : 'apps'}</span>
         </Button>
       </SheetTrigger>

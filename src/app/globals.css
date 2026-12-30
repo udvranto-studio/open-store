@@ -27,6 +27,10 @@
     --color-background: var(--background);
     --color-code: var(--code);
     --color-code-foreground: var(--code-foreground);
+    /* Arrivals slow into place. Departures speed away. */
+    --ease-enter: cubic-bezier(0.16, 1, 0.3, 1);
+    --ease-exit: cubic-bezier(0.7, 0, 0.84, 0);
+    --ease-pop: cubic-bezier(0.34, 1.56, 0.64, 1);
     --radius-sm: calc(var(--radius) * 0.6);
     --radius-md: calc(var(--radius) * 0.8);
     --radius-lg: var(--radius);
@@ -109,14 +113,54 @@
   }
 }
 
+/* Motion. Everything here is off when the visitor asks for reduced motion.
+   Set --i on an element to delay it by that many steps. */
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
   }
+  /* Opening text and pictures. Movement only, so nothing is ever hidden while the page loads. */
+  .motion-settle {
+    animation: motion-rise 600ms var(--ease-enter) calc(var(--i, 0) * 60ms) backwards;
+    --rise: 20px;
+  }
+  /* Cards that appear when a filter changes. */
+  .motion-card {
+    animation: motion-fade-rise 280ms var(--ease-enter) calc(var(--i, 0) * 25ms) backwards;
+    --rise: 8px;
+  }
+  /* Content that replaces other content in the same place. */
+  .motion-swap {
+    animation: motion-fade-rise 320ms var(--ease-enter) calc(var(--i, 0) * 50ms) backwards;
+    --rise: 6px;
+  }
+  /* A small confirmation, such as a tick. */
+  .motion-pop {
+    animation: motion-pop 300ms var(--ease-pop);
+  }
+  /* Panels settle as they scroll into view. Browsers without scroll timelines show them in place. */
+  @supports (animation-timeline: view()) {
+    .motion-scroll {
+      animation: motion-rise linear backwards;
+      animation-timeline: view();
+      animation-range: entry 0% entry min(100%, 320px);
+      --rise: 28px;
+    }
+  }
+}
+@keyframes motion-rise {
+  from { translate: 0 var(--rise); }
+}
+@keyframes motion-fade-rise {
+  from { opacity: 0; translate: 0 var(--rise); }
+}
+@keyframes motion-pop {
+  from { scale: 0.6; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, ::before, ::after {
     animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
     transition-duration: 1ms !important;
   }
 }

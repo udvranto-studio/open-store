@@ -32,7 +32,7 @@ export function CommandBox({ command, label, empty }: CommandBoxProps) {
         <code ref={code}>{command || empty}</code>
       </pre>
       <Button type="button" data-copy disabled={!command} onClick={copy} className="needs-js h-auto min-h-10 justify-self-start whitespace-normal">
-        {result === 'copied' ? <CheckIcon aria-hidden="true" /> : <CopyIcon aria-hidden="true" />}
+        {result === 'copied' ? <CheckIcon aria-hidden="true" className="motion-pop" /> : <CopyIcon aria-hidden="true" />}
         {result === 'copied' ? 'Copied' : result === 'blocked' ? 'Press Ctrl+C or ⌘C' : 'Copy command'}
       </Button>
       <span role="status" className="sr-only">

@@ -71,7 +71,7 @@ export default async function AppPage({ params }: Props) {
       <div className={`${WRAP} grid grid-cols-1 gap-12 py-12 lg:grid-cols-[minmax(0,1fr)_20rem] lg:gap-14 lg:py-16`}>
         <div className="grid min-w-0 content-start gap-14">
           <div className="grid gap-5">
-            <AppShot app={app} eager className="mx-auto max-h-[80dvh] w-auto rounded-2xl border" />
+            <AppShot app={app} eager className="motion-settle mx-auto max-h-[80dvh] w-auto rounded-2xl border" />
             {app.shots[1] && <AppShot app={app} view={1} alt={`Another view of ${app.name}`} className="mx-auto max-h-[80dvh] w-auto rounded-2xl border" />}
           </div>
 
@@ -113,7 +113,7 @@ export default async function AppPage({ params }: Props) {
         <div className={WRAP}>
           <h2 id="more" className={H2}>More for {taskInSentence}</h2>
           <ul className="mt-6 grid gap-3 sm:grid-cols-2 sm:gap-5 xl:grid-cols-4">
-            {apps.filter((a) => a.task === app.task && a !== app).slice(0, 4).map((other) => <AppCard app={other} key={other.id} />)}
+            {apps.filter((a) => a.task === app.task && a !== app).slice(0, 4).map((other, i) => <AppCard app={other} index={i} key={other.id} />)}
           </ul>
         </div>
       </section>

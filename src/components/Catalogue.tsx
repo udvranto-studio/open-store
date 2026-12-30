@@ -75,10 +75,10 @@ export function Catalogue() {
 
       {found.length > 0 ? (
         <ul className="mt-3 grid gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 xl:grid-cols-4">
-          {found.map((app) => <AppCard app={app} key={app.id} />)}
+          {found.map((app, i) => <AppCard app={app} index={i} key={app.id} />)}
         </ul>
       ) : (
-        <div className="mt-3 grid justify-items-center gap-4 rounded-2xl border border-dashed border-input px-6 py-16 text-center">
+        <div className="motion-swap mt-3 grid justify-items-center gap-4 rounded-2xl border border-dashed border-input px-6 py-16 text-center">
           <SearchXIcon aria-hidden="true" className="size-10 text-muted-foreground" />
           <p className="max-w-md">Try a shorter word, or the name of an app you use now, such as Photoshop.</p>
           <Button type="button" onClick={clear}>Clear filters</Button>
