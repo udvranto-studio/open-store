@@ -13,11 +13,12 @@ type Store = {
   list: string[];
   isSample: boolean;
   toggle: (id: string) => void;
+  listOpen: boolean;
+  setListOpen: (open: boolean) => void;
   system: System;
   setSystem: (system: System) => void;
   filter: Filter;
   setFilter: (filter: Filter) => void;
-  say: (message: string) => void;
 };
 
 const StoreContext = createContext<Store | null>(null);
@@ -51,9 +52,9 @@ function readList() {
 
 export function StoreProvider({ children }: { children: ReactNode }) {
   const [saved, setSaved] = useState<string[] | null>(null);
+  const [listOpen, setListOpen] = useState(false);
   const [system, setSystemState] = useState<System>('windows');
   const [filter, setFilterState] = useState<Filter>(NO_FILTER);
-  const [message, setMessage] = useState('');
 
   // The HTML is built ahead of time, so saved choices load after the first render.
   useEffect(() => {
@@ -75,10 +76,6 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     return () => window.removeEventListener('storage', sync);
   }, []);
 
-  const say = useCallback((text: string) => {
-    setMessage('');
-    requestAnimationFrame(() => setMessage(text));
-  }, []);
   const setSystem = useCallback((next: System) => {
     setSystemState(next);
     write('localStorage', SYSTEM_KEY, next);
@@ -98,18 +95,14 @@ export function StoreProvider({ children }: { children: ReactNode }) {
         setSaved(next);
         write('localStorage', LIST_KEY, next);
       },
+      listOpen,
+      setListOpen,
       system,
       setSystem,
       filter,
       setFilter,
-      say,
     };
-  }, [saved, system, setSystem, filter, setFilter, say]);
+  }, [saved, listOpen, system, setSystem, filter, setFilter]);
 
-  return (
-    <StoreContext value={store}>
-      {children}
-      <p className="sr" role="status">{message}</p>
-    </StoreContext>
-  );
+  return <StoreContext value={store}>{children}</StoreContext>;
 }
