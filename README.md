@@ -1,6 +1,8 @@
 # open-store
 An open-source software store where users can easily discover, explore, and download free open-source applications.
 
+**Live site:** https://open-store-ten.vercel.app/
+
 
 ## Run the site
 
