@@ -1,6 +1,8 @@
 # open-store
 An open-source software store where users can easily discover, explore, and download free open-source applications.
 
+Open Store is a product of [UDVRANTO](https://www.udvranto.com/).
+
 **Live site:** https://open-store-ten.vercel.app/
 
 

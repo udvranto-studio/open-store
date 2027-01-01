@@ -2,6 +2,7 @@ import data from '@data/apps.json';
 import switchData from '@data/switch.json';
 
 export const REPO = 'https://github.com/udvranto-studio/open-store';
+export const STUDIO = { name: 'UDVRANTO', url: 'https://www.udvranto.com/' };
 
 export const TASKS = {
   pictures: 'Pictures and drawing',
