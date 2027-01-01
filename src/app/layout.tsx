@@ -2,9 +2,9 @@ import type { Metadata, Viewport } from 'next';
 import { ThemeProvider } from 'next-themes';
 import { Plus_Jakarta_Sans } from 'next/font/google';
 import type { ReactNode } from 'react';
+import { Footer } from '@/components/Credit';
 import { Header } from '@/components/Header';
 import { SearchProvider } from '@/components/SearchDialog';
-import { WRAP } from '@/components/Section';
 import { StoreProvider } from '@/components/StoreProvider';
 import { Toaster } from '@/components/ui/sonner';
 import { STUDIO, apps } from '@/lib/catalogue';
@@ -34,11 +34,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             <SearchProvider>
               <Header />
               {children}
-              <footer className="border-t bg-card">
-                <div className={`${WRAP} py-8 text-sm text-muted-foreground`}>
-                  <p>Open Store is a product of <a className="font-medium text-foreground underline underline-offset-4" href={STUDIO.url}>{STUDIO.name}</a>.</p>
-                </div>
-              </footer>
+              <Footer />
               <Toaster />
             </SearchProvider>
           </StoreProvider>
